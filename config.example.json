@@ -1,0 +1,6 @@
+{
+  "CANOPY_AGENT_MANAGER": "~/agent-manager",
+  "CANOPY_GITHUB_DIR": "~/github",
+  "CANOPY_MEDIA_STACK_DIR": "~/media-stack",
+  "note": "Copy paths into environment variables if your directories differ from defaults."
+}

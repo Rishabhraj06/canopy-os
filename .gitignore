@@ -1,0 +1,27 @@
+# Secrets, tokens & environment
+.env
+.env.*
+*.pem
+*.key
+*.bak*
+
+# Local machine state & private catalogs (NEVER commit!)
+catalog.json
+catalog.js
+mcp_probe_cache.json
+cleanup_log.json
+auto_sync.log
+_quarantine/
+_removed_backup*/
+_legacy_v1/
+config.local.json
+
+# Build & runtime caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+web/node_modules/
+web/dist/
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
